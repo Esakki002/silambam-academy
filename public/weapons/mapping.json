@@ -1,0 +1,72 @@
+[
+  {
+    "weapon": "Silambam Staff",
+    "slug": "silambam-staff",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/silambam-staff.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Surul (Surul Pattai)",
+    "slug": "surul-pattai",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/surul-pattai.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Maan Kombu",
+    "slug": "maan-kombu",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/maan-kombu.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Sword (Vaal)",
+    "slug": "sword-vaal",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/sword-vaal.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Eetti (Spear)",
+    "slug": "eetti-spear",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/eetti-spear.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Valari",
+    "slug": "valari",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/valari.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Pichuva (Pichuva Knife)",
+    "slug": "pichuva-knife",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/pichuva-knife.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Alangara Silambam",
+    "slug": "alangara-silambam",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/alangara-silambam.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Combat Fighting",
+    "slug": "combat-fighting",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/combat-fighting.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  },
+  {
+    "weapon": "Martial Arts Techniques",
+    "slug": "martial-arts-techniques",
+    "status": "SEEDED_PLACEHOLDER",
+    "file": "/weapons/martial-arts-techniques.webp",
+    "note": "Ready for upload via Admin Media Library or Cloudflare R2"
+  }
+]

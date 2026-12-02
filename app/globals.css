@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: 'Cinzel', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', sans-serif;
+
+  --color-navy: #111111;
+  --color-saffron: #C41218;
+  --color-steel: #52525B;
+  --color-sand: #F3F1F1;
+  --color-warm: #FCFCFC;
+
+  --color-saffron-hover: #9B0D12;
+  --color-navy-deep: #080808;
+  --color-navy-light: #222222;
+  --color-steel-light: #71717A;
+}
+
+html {
+  scroll-behavior: initial;
+  background-color: var(--color-warm);
+  color: var(--color-navy);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: var(--color-warm);
+}
+
+/* Strike underline animation for links */
+.strike-underline {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.strike-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-saffron);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.strike-underline:hover::after,
+.strike-underline.active::after {
+  transform: scaleX(1);
+}
+
+/* Staff sweep reveal clip-path */
+.staff-sweep-reveal {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  transition: clip-path 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.staff-sweep-hidden {
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  transform: translateX(-16px);
+}
+
+/* Spinning staff hero loader */
+@keyframes staffSpinProgress {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinning-staff-ring {
+  animation: staffSpinProgress 1.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Lenis smooth scrolling recommendations */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Weapon card tilt and sweep */
+.weapon-card {
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease;
+}
+
+.weapon-card:hover {
+  transform: translateY(-4px) rotate(0.4deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .staff-sweep-hidden {
+    clip-path: none !important;
+    transform: none !important;
+    opacity: 0;
+  }
+  .staff-sweep-reveal {
+    clip-path: none !important;
+    transform: none !important;
+    opacity: 1;
+    transition: opacity 0.3s ease !important;
+  }
+  .strike-underline::after {
+    transition: opacity 0.2s ease !important;
+    transform: scaleX(1) !important;
+    opacity: 0;
+  }
+  .strike-underline:hover::after,
+  .strike-underline.active::after {
+    opacity: 1;
+  }
+}
