@@ -27,7 +27,7 @@ export async function POST(req: NextRequest) {
     const referenceId = `TJ-${new Date().getFullYear()}-${randomSuffix}`;
 
     // 4. Save to Supabase admissions table (if connected)
-    const supabase = createServerSupabaseClient();
+    const supabase = await createServerSupabaseClient();
     if (supabase) {
       const { error: dbError } = await supabase.from('admissions').insert([
         {

@@ -23,7 +23,7 @@ export async function POST(req: NextRequest) {
     }
 
     // 3. Save to Supabase enquiries table (if connected)
-    const supabase = createServerSupabaseClient();
+    const supabase = await createServerSupabaseClient();
     if (supabase) {
       const { error: dbError } = await supabase.from('enquiries').insert([
         {

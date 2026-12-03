@@ -13,7 +13,7 @@ export async function GET() {
 
   if (supabaseUrl && supabaseAnon) {
     try {
-      const supabase = createServerSupabaseClient();
+      const supabase = await createServerSupabaseClient();
       if (supabase) {
         const { error } = await supabase.from('site_settings').select('id').limit(1);
         if (!error) {

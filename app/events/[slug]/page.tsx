@@ -13,8 +13,13 @@ export function generateStaticParams() {
   }));
 }
 
-export default function EventDetailPage({ params }: { params: { slug: string } }) {
-  const event = FALLBACK_EVENTS.find(e => e.slug === params.slug);
+export default async function EventDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const event = FALLBACK_EVENTS.find(e => e.slug === slug);
 
   if (!event) {
     notFound();
